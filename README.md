@@ -6,4 +6,4 @@
 🧠 Exploring: SIEM tools, SOC workflows, cybersecurity fundamentals <br/>
 🛠️ Projects coming soon: Lab-based challenges, CTF labs, and more! <br/>
 
-![Jasmin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Storm-3&show_icons=true&theme=default)
+![Jasmin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Storm-3&show_icons=true&theme=radical)
